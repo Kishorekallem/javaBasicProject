@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - District Library</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #3f51b5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            margin: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card a {
+            text-decoration: none;
+            color: #3f51b5;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Welcome Admin</h1>
+        <h2>District Library Management</h2>
+    </div>
+
+    <div class="container">
+        <div class="card"><a href="addBook.html">Add New Book</a></div>
+        <div class="card"><a href="ViewAllBooksServlet">View All Books</a></div>
+        <div class="card"><a href="AdminBookManagerServlet">Manage Books</a></div>
+        
+        <div class="card"><a href="IssuedBooksServlet">View Issued Books</a></div>
+        <div class="card"><a href="ManageStudentsServlet">Manage Students</a></div>
+    </div>
+</body>
+</html>
